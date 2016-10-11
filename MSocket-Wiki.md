@@ -21,15 +21,15 @@ pending
 
 ## Code
 
-MSocket code is open source and can be cloned from [Code repository](https://github.com/MobilityFirst/GNS.git).  In the repository, the MSocket packages are `edu/umass/cs/msocket/**`.
+MSocket code is open source and can be cloned from [Code repository](https://github.com/MobilityFirst/msocket.git).
 
 Instructions to compile MSocket jar are as follows.
 
-Go to the GNS top level directory that contains `build.xml` file and compile the source using `ant jar`. Compiled jars are in `jars` folder. The following two msocket jars are generated.
+Go to the msocket top level directory that contains `build.xml` file and compile the source using `ant jar`. Compiled jars are in `jars` folder. The following two msocket jars are generated.
 
-1. `msocket.jar` contains MSocket and MServerSocket classes.
+1. `msocket-1.0.0.jar` contains MSocket and MServerSocket classes.
 
-2. `msocket-proxy-console.jar` contains the dproxy related classes.
+2. `msocket-proxy-console-1.0.0.jar` contains the dproxy related classes.
 
 ## Documentation
 MSocket javadoc is avaiable [JavaDoc](https://ayadavumass.github.io/msocketDoc/)
