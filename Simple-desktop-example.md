@@ -2,7 +2,7 @@
 
 **Steps:**
 
-1. Download the latest `msocket-1.0.0.jar` release from [here](https://github.com/MobilityFirst/msocket/releases).
+1. Download the latest `msocket-1.0.0.jar` from [here](https://github.com/MobilityFirst/msocket/releases).
 
 
 2. A brief description of the  sample server and client example is as follows. In the example a server, using MSocket, starts behind NAT and waits for clients to connect to it. The client in the example connects to the server, which is behind NAT, and both the server and the client exchange hello world messages 10 times and then close their respective sockets.
