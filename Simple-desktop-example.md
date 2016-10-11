@@ -35,11 +35,11 @@
 
     Compile `TestMSocketClient.java`
     
-    `javac -cp ../msocket.jar TestMSocketClient.java`
+    `javac -cp msocket-1.0.0.jar TestMSocketClient.java`
 
     Run `TestMSocketClient`
     
-    `java -cp ../msocket.jar:. TestMSocketClient myTestServer`
+    `java -cp msocket-1.0.0.jar:. TestMSocketClient myTestServer`
 
     `myTestServer` argument is the name of the server to connect to.
 
