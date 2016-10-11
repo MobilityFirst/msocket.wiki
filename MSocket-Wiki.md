@@ -12,7 +12,7 @@ It supports:
 3. Mobile-to-Mobile communication: relaying behind NATs via proxies.
 
 # Simple desktop example
-A hello world server client example using MSocket is on [Desktop example](https://github.com/ayadavumass/GNS/wiki/Simple-desktop-example) page.
+A hello world server client example using MSocket is on [Desktop example](https://github.com/MobilityFirst/msocket/wiki/Sinmple-desktop-example) page.
 
 # Simple example application for android
 pending
