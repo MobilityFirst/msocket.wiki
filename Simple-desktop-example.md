@@ -1,6 +1,3 @@
-There are two ways 1) Pre-compiled binary , 2) Compiling source code
-
-## Pre-compiled binary
 Prerequisites: JDK1.8+, bash
 
 Steps:
