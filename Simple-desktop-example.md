@@ -41,7 +41,7 @@
     
     `java -cp msocket-1.0.0.jar:. TestMSocketClient myTestServer`
 
-    `myTestServer` argument is the name of the server to connect to.
+    `myTestServer` argument is the name of the server to connect to. The name of the server should be same as given in the step 4.
 
 6. Both the server and the client applications exchange hello word messages 10 times and then close their respective sockets. On completion, the `TestMSocketServer` prints `Server application complete` and `TestMSocketClient` prints `Client application complete`.
 
