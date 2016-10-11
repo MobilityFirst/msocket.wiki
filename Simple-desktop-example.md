@@ -1,6 +1,6 @@
-Prerequisites: JDK1.8+, bash
+**Prerequisites**: JDK1.8+, bash
 
-Steps:
+**Steps:**
 
 1. Download the pre-compiled msocket jar from [Link](https://github.com/ayadavumass/Downloads/raw/master/msocket.jar)
 
