@@ -55,20 +55,3 @@ Steps:
 6. Both the server and the client applications exchange hello word messages 10 times and then close their respective sockets. On completion, the `TestMSocketServer` prints `Server application complete` and `TestMSocketClient` prints `Client application complete`.
 
 7. The above steps run both the server and the client on the same machine, but the server and the client applications can be run on different machines using the same steps.
-
-## Compiling source code
-Prerequisites: JDK1.8+, bash, git, ant
-
-Steps:
-
-1. Clone the GNS repository that contains msocket code.
-
-    `git clone https://github.com/MobilityFirst/GNS`
-
-2. Go to the GNS top level directory that contains `build.xml` file and compile the source using the following commands sequentially.
-
-    `ant clean`
-
-    `ant jar`
-
-3. Further instructions are similar to the **Pre-compiled binary** case.
