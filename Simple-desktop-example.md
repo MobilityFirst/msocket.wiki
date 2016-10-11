@@ -27,7 +27,7 @@
 
     `Listening for incoming connections`
 
-     If there is a `DUPLICATE_NAME_EXCEPTION` then restart the server with a different name.
+     If there is a `DUPLICATE_NAME_EXCEPTION` then the provided name is already taken by someone else in GNS. Restart the server with a different name.
 
 5. In the second tab, start the client following these steps.
 
